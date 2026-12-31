@@ -1,3 +1,4 @@
+UVA = '''<svg class="uv" viewBox="-250 -170 500 600" style="width:.96em;height:1.15em;display:block"><path d="M0 -50 Q10 -100 -6 -150" fill="none" stroke="#8a5a34" stroke-width="20" stroke-linecap="round"/><path d="M4 -90 Q70 -165 165 -115 Q115 -40 4 -90 Z" fill="#5E9A4B" stroke="#1d2636" stroke-width="8" stroke-linejoin="round"/><g transform="translate(-168 0)"><circle r="62" fill="#A6CF6A" stroke="#1d2636" stroke-width="8"/><path d="M-34 -20 Q-26 -39 -6 -42" stroke="#E9F5CF" stroke-width="10" fill="none" stroke-linecap="round"/></g><g transform="translate(-56 -10)"><circle r="62" fill="#A6CF6A" stroke="#1d2636" stroke-width="8"/><path d="M-34 -20 Q-26 -39 -6 -42" stroke="#E9F5CF" stroke-width="10" fill="none" stroke-linecap="round"/></g><g transform="translate(56 -10)"><circle r="62" fill="#A6CF6A" stroke="#1d2636" stroke-width="8"/><path d="M-34 -20 Q-26 -39 -6 -42" stroke="#E9F5CF" stroke-width="10" fill="none" stroke-linecap="round"/></g><g transform="translate(168 0)"><circle r="62" fill="#A6CF6A" stroke="#1d2636" stroke-width="8"/><path d="M-34 -20 Q-26 -39 -6 -42" stroke="#E9F5CF" stroke-width="10" fill="none" stroke-linecap="round"/></g><g transform="translate(-112 92)"><circle r="62" fill="#A6CF6A" stroke="#1d2636" stroke-width="8"/><path d="M-34 -20 Q-26 -39 -6 -42" stroke="#E9F5CF" stroke-width="10" fill="none" stroke-linecap="round"/></g><g transform="translate(0 84)"><circle r="62" fill="#A6CF6A" stroke="#1d2636" stroke-width="8"/><path d="M-34 -20 Q-26 -39 -6 -42" stroke="#E9F5CF" stroke-width="10" fill="none" stroke-linecap="round"/></g><g transform="translate(112 92)"><circle r="62" fill="#A6CF6A" stroke="#1d2636" stroke-width="8"/><path d="M-34 -20 Q-26 -39 -6 -42" stroke="#E9F5CF" stroke-width="10" fill="none" stroke-linecap="round"/></g><g transform="translate(-56 184)"><circle r="62" fill="#A6CF6A" stroke="#1d2636" stroke-width="8"/><path d="M-34 -20 Q-26 -39 -6 -42" stroke="#E9F5CF" stroke-width="10" fill="none" stroke-linecap="round"/></g><g transform="translate(56 184)"><circle r="62" fill="#A6CF6A" stroke="#1d2636" stroke-width="8"/><path d="M-34 -20 Q-26 -39 -6 -42" stroke="#E9F5CF" stroke-width="10" fill="none" stroke-linecap="round"/></g><g transform="translate(-56 270)"><circle r="62" fill="#A6CF6A" stroke="#1d2636" stroke-width="8"/><path d="M-34 -20 Q-26 -39 -6 -42" stroke="#E9F5CF" stroke-width="10" fill="none" stroke-linecap="round"/></g><g transform="translate(56 270)"><circle r="62" fill="#A6CF6A" stroke="#1d2636" stroke-width="8"/><path d="M-34 -20 Q-26 -39 -6 -42" stroke="#E9F5CF" stroke-width="10" fill="none" stroke-linecap="round"/></g><g transform="translate(0 355)"><circle r="62" fill="#A6CF6A" stroke="#1d2636" stroke-width="8"/><path d="M-34 -20 Q-26 -39 -6 -42" stroke="#E9F5CF" stroke-width="10" fill="none" stroke-linecap="round"/></g></svg>'''
 NOMES = ['uno', 'dos', 'tres', 'cuatro', 'cinco', 'seis', 'siete', 'ocho', 'nueve', 'diez', 'once', 'doce']
 PASSO = 1.15
 PV = 'provincias:'
@@ -23,12 +24,12 @@ ROTEIRO = {
  ],
  'mudo': [['@c1:quatro-0.1', '@e1-0.1']],
  'cenas': [
-  {'tipo': 'gancho', 'de': '@a1-0.35', 'fundo': 'noite', 'chip': 'Nochevieja en España', 'chipCor': 'ouro', 'titulo': '12 uvas.<br><em>12 badaladas.</em>', 'icone': '🍇', 'tIcone': '@a1-0.1', 'medY': 700,
+  {'tipo': 'gancho', 'de': '@a1-0.35', 'fundo': 'noite', 'chip': 'Nochevieja en España', 'chipCor': 'ouro', 'titulo': '12 uvas.<br><em>12 badaladas.</em>', 'icone': UVA, 'tIcone': '@a1-0.1', 'medY': 700,
    'extras': [{'html': 'Você <b>conseguiria?</b>', 'y': 1140, 't': '@a1:você'}]},
   {'tipo': 'mapa', 'de': '@b1', 'base': 'es', 'passos': [
      {'t': '@b1', 'foco': {'bbox': [-9.6, 35.9, 4.4, 43.9]}, 'folga': 1.05, 'dur': 1.6, 'zoomIni': .85,
       'titulo': {'chip': 'España', 'html': '<em class="pf">Nochevieja</em>', 't': '@b1:virada'},
-      'cartoes': [{'ic': '🍇', 'es': 'las uvas de la suerte', 'pt': 'as uvas da sorte', 't': '@b1:las uvas+0.2', 'x': 150, 'y': 1080}]},
+      'cartoes': [{'ic': UVA, 'es': 'las uvas de la suerte', 'pt': 'as uvas da sorte', 't': '@b1:las uvas+0.2', 'x': 150, 'y': 1080}]},
      {'t': '@b2', 'foco': {'chaves': [PV + 'Madrid']}, 'folga': 1.6, 'dur': 1.8,
       'destaques': [{'chave': PV + 'Madrid', 't': '@b2+0.3'}],
       'rotulos': [{'texto': 'Puerta del Sol', 'lonlat': [-3.7035, 40.4169], 'cidade': True, 'classe': 'nm-cidade', 't': '@b2:puerta'}],
@@ -42,7 +43,7 @@ ROTEIRO = {
   {'tipo': 'uvas', 'de': '@d1', 'chip': 'Conta comigo', 'nota': '⏩ Treino acelerado. Ao vivo: <b>1 a cada 3 s</b>', 'toques': TOQ, 'nomes': NOMES, 'tFim': '@n12+0.7', 'notaY': 1330, 'tNota': '@d1>+0.15',
    'sons': [[t, 'campana'] for t in TOQ] + [['@n12+0.7', 'confete']]},
   {'tipo': 'gancho', 'de': '@e1-0.1', 'fundo': 'noite', 'chip': 'Medianoche', 'chipCor': 'ouro', 'titulo': '<em>¡Feliz Año<br>Nuevo!</em>', 'ts': ['@e1', '@e2'], 'icone': '🥳', 'tIcone': '@e1+0.1', 'medY': 740},
-  {'tipo': 'gancho', 'de': '@f1', 'chip': 'Comenta aqui', 'titulo': 'Até qual uva<br><em>você chegou?</em>', 'icone': '🍇', 'tIcone': '@f1+0.2', 'medY': 700,
+  {'tipo': 'gancho', 'de': '@f1', 'chip': 'Comenta aqui', 'titulo': 'Até qual uva<br><em>você chegou?</em>', 'icone': UVA, 'tIcone': '@f1+0.2', 'medY': 700,
    'extras': [{'html': '<b>¿Siete? ¿Diez? ¿Las doce?</b>', 'y': 1150, 't': '@f1:número'}]},
   {'tipo': 'cta', 'de': '@z', 'tw': ['@z:aprenda', '@z:explore', '@z:descubra']},
  ],
